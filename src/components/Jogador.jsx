@@ -1,0 +1,28 @@
+import React from "react";
+import "./jogador.css";
+export default function Jogador({nome, imagem,posicao , time, avaliacao}){
+//corpo do componente(tudo que vai ser retornado aqui vai ser renderizado na tela)
+    return(
+        // elemento raiz do card (ultilizando semantica para agrupar p conteudo dp jogador)
+        <article className="jogador">
+            <div className="cabecalho">
+                {/* imagem do jogador 
+                SRC: caminho url da imagem 
+                ALT: acessibilidade*/}
+                <img src={imagem} alt={nome} className="cj-imagem"/>
+                {/* bloco de imformaçoes tetuais ao lado da imagem */}
+                <div className="cj-info">
+                    <h3 className="cj-nome">{nome}</h3>
+                    <span className="cj-etiqueta">{posicao}</span>
+                 
+                </div>
+            </div> 
+            {/*area de imformaçoes resumidas como tipo e avaliacao */}
+            <div className="cj-meta">
+                <span><strong>Time</strong>{time}</span>
+                <span><strong>Avaliacao</strong>{avaliacao}</span>
+
+            </div>
+        </article>
+    )
+}

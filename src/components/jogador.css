@@ -1,0 +1,67 @@
+/*----------card principal------------*/
+
+.jogador {
+    background: black;
+    color: white;
+    border: 1px solid rgb(0, 13, 255);
+    border-radius: 16px;
+    padding: 24px;
+    width: 320px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Quando passar o mouse */
+.jogador:hover {
+    animation: pulse 2.6s infinite alternate; /* aplica a animação */
+    box-shadow: 10px 10px 24px rgba(0, 110, 255, 0.821);
+}
+
+/* Definição da animação */
+@keyframes pulse {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
+}
+
+.cj-cabecalho{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 14px;
+}
+
+.cj-imagem{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgb(0, 102, 255);
+}
+
+.cj-info .cj-nome{
+   margin: 0;
+   font-size: 1.3rem;
+
+}
+
+.cj-etiqueta{
+
+    display: inline-block;
+    margin-top: 6px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    background: black;
+    color: white;
+    border: 1px solid rgb(0, 255, 17);
+}
+
+.cj-meta{
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    margin-top: 14px;
+}
